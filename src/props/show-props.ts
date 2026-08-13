@@ -1,3 +1,3 @@
 export type ShowProps = {
-  show: boolean;
+  show?: boolean;
 };
