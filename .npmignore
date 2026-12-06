@@ -4,3 +4,4 @@ src
 .github
 *.log
 tsconfig.json
+TO_ADD.md

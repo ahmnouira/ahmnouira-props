@@ -1,3 +1,3 @@
 export type FileProps = {
-  file: File;
+  file?: File;
 };

@@ -2,3 +2,4 @@ node_modules
 .DS_Store
 dist
 package
+TO_ADD.md

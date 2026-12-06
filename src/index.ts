@@ -4,7 +4,6 @@ export * from "./models/user-entity";
 export * from "./models/role";
 export * from "./models/status";
 export * from "./models/user";
-
 export * from "./props/add-props";
 export * from "./props/adding-props";
 export * from "./props/admin-props";
@@ -84,3 +83,6 @@ export * from "./props/register-props";
 export * from "./props/section-props";
 export * from "./props/smaller-props";
 export * from "./props/secondary-props";
+export * from "./props/button-loading-props";
+export * from "./props/click-s-props";
+export * from "./props/count-props";

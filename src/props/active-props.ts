@@ -1,3 +1,3 @@
-export type ActiveProps = {
-  active?: boolean;
+export type ActiveProps<T = boolean> = {
+  active?: T;
 };

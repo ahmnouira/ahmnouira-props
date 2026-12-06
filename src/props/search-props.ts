@@ -1,4 +1,4 @@
 export type SearchProps = {
-  query: string;
-  onSearch: (value: string) => void;
+  query?: string;
+  onSearch?: (value: string) => void;
 };
