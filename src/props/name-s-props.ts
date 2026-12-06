@@ -1,3 +1,3 @@
-export type NameProps = {
+export type NameSProps = {
   name: string;
 };
